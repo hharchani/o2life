@@ -1,236 +1,521 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>O2 Life – Pure & Safe Drinking Water</title>
-
-<!-- Bootstrap -->
-<link rel="stylesheet" href="bootstrap.css">
-
-<!-- Main Styles -->
-<link rel="stylesheet" href="style.css">
-
-<style>
-    /* Modern clean navigation */
-    #primary-menu {
-        display: flex;
-        justify-content: center;
-        background: rgba(255,255,255,0.8);
-        backdrop-filter: blur(8px);
-        padding: 12px 0;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O2 Life – Pure & Safe 20-Litre Drinking Water | Gachibowli, Hyderabad</title>
+  <meta name="description" content="Multi-stage RO & UV purified 20-litre packaged drinking water jars delivered daily in Gachibowli, Nanakramguda, Kokapet, Madhapur, and surrounding areas by Veerabhadra Agencies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0056b3;
+      --primary-dark: #003d82;
+      --accent: #0ea5e9;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --bg-light: #f4f8fc;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --white: #ffffff;
     }
 
-    #primary-menu ul {
-        list-style: none;
-        display: flex;
-        gap: 25px;
-        margin: 0;
-        padding: 0;
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
-    #primary-menu li a {
-        font-size: 17px;
-        font-weight: 600;
-        color: #004f9f;
-        text-transform: uppercase;
-        padding-bottom: 3px;
-        border-bottom: 2px solid transparent;
-        transition: 0.3s;
-    }
-
-    #primary-menu li a:hover {
-        color: #0b7dda;
-        border-bottom: 2px solid #0b7dda;
-    }
-
-    /* Section titles */
-    .section-title {
-        font-size: 32px;
-        font-weight: 700;
-        text-align: center;
-        margin-bottom: 20px;
-        color: #003e78;
-    }
-
-    /* Smooth layout spacing */
-    section {
-        padding: 70px 0;
-    }
-
-    /* Smooth scroll */
     html {
-        scroll-behavior: smooth;
+      scroll-behavior: smooth;
     }
-</style>
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      color: var(--primary-dark);
+      font-weight: 700;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-dot {
+      width: 14px;
+      height: 14px;
+      background: linear-gradient(135deg, var(--accent), var(--primary));
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(-45deg);
+      display: inline-block;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .btn-admin {
+      padding: 0.4rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #003366 0%, #0056b3 60%, #0ea5e9 100%);
+      color: var(--white);
+      padding: 4.5rem 1.25rem;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 1.25rem;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      opacity: 0.92;
+      max-width: 620px;
+      margin: 0 auto 2rem;
+    }
+
+    .cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 1.6rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      text-decoration: none;
+      transition: transform 0.15s, background-color 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--primary-dark);
+    }
+
+    .btn-outline {
+      border: 1.5px solid rgba(255, 255, 255, 0.7);
+      color: var(--white);
+    }
+
+    /* Sections */
+    section {
+      padding: 4rem 1.25rem;
+    }
+
+    .bg-light {
+      background-color: var(--bg-light);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.9rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      max-width: 640px;
+      margin: 0 auto 2.5rem;
+    }
+
+    /* Features / About Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Order & Pricing Box */
+    .order-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.25rem;
+      align-items: center;
+    }
+
+    .price-tag {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin: 0.5rem 0;
+    }
+
+    .price-tag span {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .info-list {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .info-list li {
+      padding: 0.45rem 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.96rem;
+    }
+
+    .info-list li:last-child {
+      border-bottom: none;
+    }
+
+    .order-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .order-actions .btn {
+      text-align: center;
+      width: 100%;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-soft {
+      background: #e0f2fe;
+      color: var(--primary-dark);
+    }
+
+    /* Updates Timeline */
+    .updates-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .update-item {
+      background: var(--white);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 0 8px 8px 0;
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .update-date {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--primary);
+      letter-spacing: 0.04em;
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    .contact-grid a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-grid a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 2rem 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer p + p {
+      margin-top: 0.35rem;
+      opacity: 0.8;
+    }
+  </style>
 </head>
-<!-- Header -->
-<header style="background: rgba(255,255,255,0.85); 
-               backdrop-filter: blur(10px); 
-               position: fixed; top: 0; left: 0; width: 100%; 
-               z-index: 2000; box-shadow: 0 2px 10px rgba(0,0,0,0.08);">
+<body>
 
-    <div style="display:flex; justify-content:space-between; align-items:center; max-width:1200px; margin:auto; padding:10px 20px;">
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>O<sub>2</sub> Life</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#order">Order</a></li>
+          <li><a href="#updates">Updates</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="admin.html" class="btn-admin">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-        <!-- LOGO -->
-        <a href="#home">
-            <img src="logo.svg" alt="O2 Life Logo" style="height:75px; width:auto; display:block;">
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">Trusted by 400+ Homes &amp; Offices in Hyderabad</div>
+      <h1>Pure, Safe 20-Litre Drinking Water — Delivered Daily</h1>
+      <p>
+        Multi-stage RO micro-filtration and UV sterilised packaged drinking water from
+        Veerabhadra Agencies. Prompt doorstep delivery across Gachibowli and nearby areas.
+      </p>
+      <div class="cta-group">
+        <a href="https://wa.me/919848687481?text=Hi%20O2%20Life,%20I%20would%20like%20to%20order%2020L%20water%20jars." target="_blank" rel="noopener" class="btn btn-whatsapp">
+          Order on WhatsApp
         </a>
-
-        <!-- DESKTOP MENU -->
-        <nav class="desktop-menu">
-            <ul style="display:flex; gap:25px; list-style:none; margin:0; padding:0;">
-                <li><a href="#home" class="active">🏠 Home</a></li>
-                <li><a href="#about">ℹ️ About</a></li>
-                <li><a href="#order">🛒 Order</a></li>
-                <li><a href="#updates">📢 Updates</a></li>
-                <li><a href="#gallery">🖼 Gallery</a></li>
-                <li><a href="#contact">📞 Contact</a></li
-                <li><a href="#" onclick="openAdmin()">🔐 Admin</a></li>
-
-            </ul>
-        </nav>
-
+        <a href="#order" class="btn btn-secondary">Refill &amp; Bulk Orders</a>
+      </div>
     </div>
-</header>
-
-<!-- Hero Slider -->
-<section id="home">
-    <div class="slider-container">
-        <img src="badripic8.jpg" style="width:100%; height:auto;">
-    </div>
-</section>
-
-<!-- ABOUT SECTION -->
-<section id="about" style="padding:80px 0; background:#f7f9fc;">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-8 text-center">
-                <h2 style="font-size:36px; font-weight:700; color:#003e78; margin-bottom:20px;">About Us</h2>
-                <p class="lead" style="font-size:18px; line-height:1.7; color:#333;">
-                    Clean and safe drinking water is essential for good health. At <strong>O2life</strong>, 
-                    every drop is purified through an advanced multi-stage filtration system and 
-                    strict quality checks to ensure it is safe, fresh, and healthy.
-                </p>
-                <p class="lead" style="font-size:18px; line-height:1.7; color:#333;">
-                    We are committed to providing high-quality packaged drinking water with reliable 
-                    doorstep delivery. Our goal is simple — 
-                    <strong>pure water, delivered with care, trust, and consistency.</strong>
-                </p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ORDER NOW Section -->
-<section id="order" style="padding:60px 0; text-align:center;">
-    <h2 style="font-size:32px; font-weight:700; color:#003e78; margin-bottom:20px;">ORDER NOW</h2>
-    <p class="lead" style="max-width:800px; margin:auto;">
-        We supply 20 Litre water bottles at reasonable prices. Keeping customer health in mind,
-        we maintain high-quality drinking water. Our prompt and sincere service has gained
-        us over <strong>400 regular customers</strong>.
-    </p>
-    <br>
-    <p class="lead" style="font-size:18px;"><strong>Timings:</strong> 9 AM – 9 PM</p>
-    <p class="lead" style="max-width:850px; margin:auto; font-size:18px;">
-        <strong>Areas covered:</strong> Gachibowli, Indira Nagar, Nanakramguda, Telecom Nagar,
-        Kokapet, Khajaguda, Madhapur, and surrounding areas.
-    </p>
-    <br>
-    <h3 style="font-size:24px; color:#003e78; margin-top:20px;">
-        Bulk orders can be supplied with 1–2 days prior request.
-    </h3>
-    <br><br>
-
-    <!-- Buttons -->
-    <div>
-        <a href="https://forms.gle/TyfEvoXLhohyo5eS6" 
-           class="btn btn-primary btn-lg" 
-           style="margin:10px; padding:12px 25px; font-size:18px;">
-           Refill Order
-        </a>
-
-        <a href="https://forms.gle/hQoakcAN1PXHmXPa8" 
-           class="btn btn-success btn-lg" 
-           style="margin:10px; padding:12px 25px; font-size:18px;">
-           Bulk Orders
-        </a>
-
-        <a href="https://api.whatsapp.com/send?phone=919703259648&text=Hi%20O2%20Life" class="btn-success"
-           class="btn btn-success btn-lg" 
-           style="margin:10px; padding:12px 25px; font-size:18px;">
-           WhatsApp Orders
-        </a>
-    </div>
-</section>
-
-<!-- Updates Section -->
-<section id="updates" style="padding: 70px 20px; background:#f8fbff;">
-    <div style="max-width: 900px; margin: auto; text-align:center;">
-
-        <h2 style="font-size: 34px; font-weight: 700; color:#003e78; margin-bottom: 20px;">
-            Latest News
-        </h2>
-
-        <div style="text-align:left; font-size:16px; color:#333; line-height:1.6; max-width:800px; margin:auto;">
-            <p>• <strong>March 2025:</strong> We have added a new water purification system to ensure even higher quality water for our customers.</p>
-            <p>• <strong>February 2025:</strong> Expanded delivery to new areas including Kokapet and Madhapur for faster doorstep service.</p>
-            <p>• <strong>January 2025:</strong> Launched our WhatsApp order service for quicker and convenient ordering.</p>
-            <p>• <strong>December 2024:</strong> Celebrated reaching 400+ regular customers. Thank you for your trust and support!</p>
-        </div>
-    </div>
-</section>
-
-</section>
-
-  <!-- Gallery (placeholder) -->
-  <section id="gallery">
-    <div class="container">
-      <h2 class="section-title">Gallery</h2>
-      <p style="text-align:center; color:#555;">Gallery images will appear here.</p>
-    </div>
-  
   </section>
 
-<!-- Contact -->
-<footer id="contact" style="padding:70px 20px; background:#002d5b; color:white;">
-    <div style="max-width:1000px; margin:auto; text-align:center;">
-        <h2 style="font-size: 32px; font-weight:700; margin-bottom:20px; color:white;">Contact Us</h2>
-        <p style="font-size:18px; margin:8px 0;"><strong>Veerabhadra Agencies</strong></p>
-        <p style="font-size:17px; margin:8px 0;">Gachibowli, Hyderabad</p>
-        <p style="font-size:17px; margin:8px 0;">📞 Mobile: <strong>9848687481</strong>, <strong>9703259648</strong></p>
-        <p style="font-size:17px; margin:8px 0;">
-            ✉ Email: <a href="mailto:badri@o2life.co.in" style="color:#7fc8ff;">badri@o2life.co.in</a>, 
-            <a href="mailto:o2lifehyd@gmail.com" style="color:#7fc8ff;">o2lifehyd@gmail.com</a>
-        </p>
-        <p style="margin-top:30px; font-size:15px; opacity:0.8;">
-            © Veerabhadra Agencies — Powered by 
-            <a href="http://www.o2life.co.in/" style="color:#7fc8ff;">O2 Life</a>
-        </p>
+  <!-- About Section -->
+  <section id="about" class="bg-light">
+    <div class="container">
+      <h2 class="section-title">Why Choose O<sub>2</sub> Life?</h2>
+      <p class="section-subtitle">
+        Clean and safe drinking water is essential for good health. Every 20-litre jar undergoes strict quality checks so you receive pure water with care, trust, and consistency.
+      </p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Multi-Stage RO + UV Purification</h3>
+          <p>Purified through advanced Reverse Osmosis (RO) micro-filtration and UV sterilisation for fresh, clean drinking water without added minerals.</p>
+        </div>
+        <div class="card">
+          <h3>400+ Regular Customers</h3>
+          <p>Proudly supplying homes, apartments, and corporate offices across Gachibowli with punctual and dependable daily service.</p>
+        </div>
+        <div class="card">
+          <h3>Corporate &amp; Bulk Supply</h3>
+          <p>Reliable 20-litre jar supply for offices, events, and institutional orders with just 1–2 days prior notice.</p>
+        </div>
+      </div>
     </div>
-</footer>
+  </section>
 
-<!-- Footer Bottom -->
-<footer style="background:#003e78; color:white; padding:25px; text-align:center;">
-    © 2025 O2 Life. All Rights Reserved.
-</footer>
+  <!-- Order Section -->
+  <section id="order">
+    <div class="container">
+      <h2 class="section-title">Order Now</h2>
+      <p class="section-subtitle">
+        Fast, hassle-free delivery between <strong>9 AM – 9 PM</strong>.
+      </p>
+      <div class="order-box">
+        <div>
+          <h3>O<sub>2</sub> Life 20-Litre Packaged Drinking Water</h3>
+          <div class="price-tag">₹60 <span>/ 20-litre jar (M.R.P.)</span></div>
+          <ul class="info-list">
+            <li><strong>Timings:</strong> 9:00 AM – 9:00 PM (Daily)</li>
+            <li><strong>Delivery Areas:</strong> Gachibowli, Indira Nagar, Nanakramguda, Telecom Nagar, Kokapet, Khajaguda, Madhapur &amp; surrounding areas</li>
+            <li><strong>Bulk Orders:</strong> Supplied with 1–2 days prior request</li>
+          </ul>
+        </div>
+        <div class="order-actions">
+          <a href="https://wa.me/919848687481?text=Hi%20O2%20Life,%20I%20would%20like%20to%20place%20a%20refill%20order." target="_blank" rel="noopener" class="btn btn-whatsapp">
+            Order via WhatsApp
+          </a>
+          <a href="refill.html" class="btn btn-primary">Refill Order</a>
+          <a href="bulk.html" class="btn btn-soft">Bulk / Corporate Orders</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- Scripts -->
-<script src="jquery.js"></script>
-<script src="plugins.js"></script>
-<script src="functions.js"></script>
+  <!-- Latest Updates Section -->
+  <section id="updates" class="bg-light">
+    <div class="container">
+      <h2 class="section-title">Latest Updates</h2>
+      <div class="updates-list">
+        <div class="update-item">
+          <div class="update-date">March 2025</div>
+          <p>Added a new water purification system to ensure even higher quality drinking water for our customers.</p>
+        </div>
+        <div class="update-item">
+          <div class="update-date">February 2025</div>
+          <p>Expanded delivery to Kokapet and Madhapur for faster doorstep service.</p>
+        </div>
+        <div class="update-item">
+          <div class="update-date">January 2025</div>
+          <p>Launched our WhatsApp order service for quicker and more convenient ordering.</p>
+        </div>
+        <div class="update-item">
+          <div class="update-date">December 2024</div>
+          <p>Celebrated reaching 400+ regular customers. Thank you for your trust and support!</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- WhatsApp Login Script -->
-<script>
-function sendLogin(event) {
-    event.preventDefault();
-    let user = document.getElementById("login_user").value;
-    let url = "https://api.whatsapp.com/send?phone=YOUR_WHATSAPP_NUMBER&text=" +
-              "🔐 *Customer Login Attempt* %0A%0A" +
-              "*User:* " + user;
-    window.open(url, "_blank");
-}
-</script>
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-subtitle">Veerabhadra Agencies — Gachibowli, Hyderabad-32</p>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Phone / WhatsApp</h3>
+          <p><a href="tel:+919848687481">+91 98486 87481</a></p>
+          <p><a href="tel:+919703259648">+91 97032 59648</a></p>
+        </div>
+        <div class="card">
+          <h3>Email</h3>
+          <p><a href="mailto:badri@o2life.co.in">badri@o2life.co.in</a></p>
+          <p><a href="mailto:o2lifehyd@gmail.com">o2lifehyd@gmail.com</a></p>
+        </div>
+        <div class="card">
+          <h3>Address</h3>
+          <p>Veerabhadra Agencies</p>
+          <p>Gachibowli, Hyderabad, Telangana</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 O<sub>2</sub> Life — Veerabhadra Agencies. All Rights Reserved.</p>
+    <p>Powered by <a href="https://o2life.co.in">O2 Life</a></p>
+  </footer>
 
 </body>
 </html>
