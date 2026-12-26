@@ -3,26 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>O2 Life – Pure & Safe 20-Litre Drinking Water | Gachibowli, Hyderabad</title>
-  <meta name="description" content="Multi-stage RO & UV purified 20-litre packaged drinking water jars delivered daily in Gachibowli, Nanakramguda, Kokapet, Madhapur, and surrounding areas by Veerabhadra Agencies." />
+  <title>O2 Life – Pure &amp; Safe 20-Litre Drinking Water | Gachibowli, Hyderabad</title>
+  <meta name="description" content="Multi-stage RO &amp; UV purified 20-litre packaged drinking water jars delivered daily in Gachibowli, Nanakramguda, Kokapet, Madhapur, and surrounding areas by Veerabhadra Agencies." />
+  <link rel="icon" type="image/jpeg" href="o2life-logo.jpg" />
+  <link rel="apple-touch-icon" href="o2life-logo.jpg" />
+  <meta property="og:title" content="O2 Life – Pure &amp; Safe 20-Litre Drinking Water" />
+  <meta property="og:description" content="RO &amp; UV purified 20-litre packaged drinking water delivered by Veerabhadra Agencies in Gachibowli, Hyderabad." />
+  <meta property="og:image" content="https://o2life.co.in/o2life-logo.jpg" />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
+      --navy: #041c33;
+      --sapphire: #073b63;
       --primary: #0056b3;
       --primary-dark: #003d82;
       --accent: #0ea5e9;
+      --aqua: #10b5e8;
+      --mint: #14b8a6;
       --whatsapp: #16a34a;
       --whatsapp-dark: #15803d;
-      --bg-light: #f4f8fc;
-      --text-main: #1e293b;
-      --text-muted: #475569;
-      --border: #e2e8f0;
+      --bg-light: #f4f9ff;
+      --ice: #eaf4ff;
+      --ice-soft: #f7fbff;
+      --text-main: #0f2238;
+      --text-muted: #4b627a;
+      --border: #dce9f7;
       --white: #ffffff;
+      --shadow-sm: 0 8px 24px rgba(4, 28, 51, 0.06);
+      --shadow-md: 0 18px 42px rgba(4, 28, 51, 0.12);
+      --shadow-card: 0 28px 65px rgba(3, 24, 48, 0.24);
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -33,10 +48,11 @@
     }
 
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--text-main);
       background-color: var(--white);
-      line-height: 1.6;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
     }
 
     /* Header & Navigation */
@@ -44,15 +60,15 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(7, 59, 99, 0.09);
     }
 
     .nav-container {
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 0.9rem 1.25rem;
+      padding: 0.72rem 1.25rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -63,21 +79,23 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.7rem;
       text-decoration: none;
-      color: var(--primary-dark);
-      font-weight: 700;
+      color: var(--navy);
+      font-weight: 800;
       font-size: 1.35rem;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
     }
 
-    .brand-dot {
-      width: 14px;
-      height: 14px;
-      background: linear-gradient(135deg, var(--accent), var(--primary));
-      border-radius: 50% 50% 50% 0;
-      transform: rotate(-45deg);
-      display: inline-block;
+    .brand-logo {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #06121d;
+      padding: 3px 7px;
+      border: 1px solid rgba(16, 181, 232, 0.35);
+      box-shadow: 0 6px 16px rgba(0, 61, 130, 0.16);
     }
 
     nav ul {
@@ -91,8 +109,8 @@
     nav a {
       text-decoration: none;
       color: var(--text-muted);
-      font-weight: 500;
-      font-size: 0.95rem;
+      font-weight: 600;
+      font-size: 0.93rem;
       transition: color 0.2s;
     }
 
@@ -101,137 +119,268 @@
     }
 
     .btn-admin {
-      padding: 0.4rem 0.85rem;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 0.85rem;
+      padding: 0.45rem 0.95rem;
+      border: 1.5px solid var(--border);
+      background: var(--ice-soft);
+      color: var(--primary-dark) !important;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .btn-admin:hover {
+      border-color: var(--accent);
+      background: var(--ice);
     }
 
     /* Hero Section */
     .hero {
-      background: linear-gradient(135deg, #003366 0%, #0056b3 60%, #0ea5e9 100%);
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 15% 18%, rgba(56, 232, 255, 0.24), transparent 40%),
+        radial-gradient(circle at 86% 78%, rgba(20, 184, 166, 0.24), transparent 44%),
+        linear-gradient(135deg, #031a30 0%, #073b63 52%, #0066cc 100%);
       color: var(--white);
-      padding: 4.5rem 1.25rem;
+      padding: 5rem 1.25rem 4.75rem;
       text-align: center;
     }
 
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(166, 235, 255, 0.45), transparent);
+    }
+
     .hero-inner {
-      max-width: 780px;
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
       margin: 0 auto;
     }
 
+    .hero-logo {
+      height: 92px;
+      width: auto;
+      object-fit: contain;
+      background: #06121d;
+      padding: 9px 16px;
+      border-radius: 18px;
+      border: 1.5px solid rgba(159, 235, 255, 0.45);
+      box-shadow: 0 18px 38px rgba(0, 0, 0, 0.34), 0 0 0 6px rgba(16, 181, 232, 0.14);
+      margin: 0 auto 1.3rem;
+      display: block;
+    }
+
     .hero-badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.16);
-      padding: 0.35rem 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(186, 230, 253, 0.34);
+      backdrop-filter: blur(8px);
+      padding: 0.4rem 1rem;
       border-radius: 999px;
       font-size: 0.85rem;
-      font-weight: 500;
+      font-weight: 600;
+      color: #e6f6ff;
       margin-bottom: 1.25rem;
       letter-spacing: 0.02em;
     }
 
+    .hero-badge::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #38e8ff;
+      box-shadow: 0 0 10px #38e8ff;
+    }
+
     .hero h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
-      line-height: 1.15;
-      margin-bottom: 1rem;
-      font-weight: 700;
+      font-size: clamp(2.15rem, 5.2vw, 3.2rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.1rem;
+      font-weight: 800;
+      background: linear-gradient(180deg, #ffffff 0%, #cceeff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
 
     .hero p {
-      font-size: 1.1rem;
-      opacity: 0.92;
-      max-width: 620px;
-      margin: 0 auto 2rem;
+      font-size: 1.12rem;
+      color: #dff2ff;
+      max-width: 640px;
+      margin: 0 auto 2.15rem;
     }
 
     .cta-group {
       display: flex;
       justify-content: center;
-      gap: 0.9rem;
+      gap: 0.95rem;
       flex-wrap: wrap;
     }
 
     .btn {
-      display: inline-block;
-      padding: 0.85rem 1.6rem;
-      border-radius: 8px;
-      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.9rem 1.65rem;
+      border-radius: 12px;
+      border: none;
+      font-weight: 700;
       font-size: 0.98rem;
       text-decoration: none;
-      transition: transform 0.15s, background-color 0.2s;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.2s ease, filter 0.2s ease;
     }
 
     .btn:hover {
-      transform: translateY(-1px);
+      transform: translateY(-2px);
     }
 
     .btn-whatsapp {
-      background: var(--whatsapp);
+      background: linear-gradient(135deg, #16a34a 0%, #0d9488 100%);
       color: var(--white);
+      box-shadow: 0 12px 26px rgba(22, 163, 74, 0.32);
     }
 
     .btn-whatsapp:hover {
-      background: var(--whatsapp-dark);
+      filter: brightness(1.06);
     }
 
     .btn-secondary {
       background: var(--white);
-      color: var(--primary-dark);
+      color: var(--navy);
+      box-shadow: 0 12px 26px rgba(3, 24, 48, 0.22);
     }
 
-    .btn-outline {
-      border: 1.5px solid rgba(255, 255, 255, 0.7);
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--aqua) 100%);
       color: var(--white);
+      box-shadow: 0 10px 22px rgba(0, 86, 179, 0.24);
+    }
+
+    .btn-soft {
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--primary-dark);
+      border: 1px solid rgba(186, 230, 253, 0.7);
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      background: var(--ice-soft);
+      border-bottom: 1px solid var(--border);
+      padding: 1.05rem 1.25rem;
+    }
+
+    .trust-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.75rem 1.5rem;
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--sapphire);
     }
 
     /* Sections */
     section {
-      padding: 4rem 1.25rem;
+      padding: 4.5rem 1.25rem;
     }
 
     .bg-light {
-      background-color: var(--bg-light);
+      background: linear-gradient(180deg, var(--bg-light) 0%, #ffffff 100%);
     }
 
     .container {
-      max-width: 1040px;
+      max-width: 1100px;
       margin: 0 auto;
+    }
+
+    .section-eyebrow {
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
     }
 
     .section-title {
       text-align: center;
-      font-size: 1.9rem;
-      color: var(--primary-dark);
-      margin-bottom: 0.75rem;
+      font-size: clamp(1.75rem, 3.2vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      margin-bottom: 0.7rem;
     }
 
     .section-subtitle {
       text-align: center;
       color: var(--text-muted);
-      max-width: 640px;
-      margin: 0 auto 2.5rem;
+      max-width: 650px;
+      margin: 0 auto 2.75rem;
+      font-size: 1rem;
     }
 
     /* Features / About Grid */
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 1.5rem;
     }
 
     .card {
       background: var(--white);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.75rem;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      border-radius: 16px;
+      padding: 1.9rem;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), var(--aqua), var(--mint));
+    }
+
+    .card-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--ice);
+      color: var(--primary-dark);
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 0.9rem;
     }
 
     .card h3 {
-      color: var(--primary);
+      color: var(--navy);
       margin-bottom: 0.5rem;
       font-size: 1.15rem;
+      font-weight: 700;
     }
 
     .card p {
@@ -239,74 +388,354 @@
       font-size: 0.95rem;
     }
 
-    /* Order & Pricing Box */
-    .order-box {
+    /* Order Band & Pricing Box */
+    .order-band {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 10% 16%, rgba(56, 232, 255, 0.22), transparent 42%),
+        radial-gradient(circle at 90% 84%, rgba(20, 184, 166, 0.22), transparent 45%),
+        linear-gradient(135deg, #031a30 0%, #073b63 55%, #0066cc 100%);
+      color: var(--white);
+    }
+
+    .order-band .section-eyebrow {
+      color: #7ee8ff;
+    }
+
+    .order-band .section-title {
+      color: var(--white);
+    }
+
+    .order-band .section-subtitle {
+      color: #dff2ff;
+    }
+
+    .order-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 2rem;
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 2.25rem;
+      grid-template-columns: 1fr 1.24fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    .order-box {
+      background: rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(186, 230, 253, 0.28);
+      border-radius: 20px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      box-shadow: 0 20px 45px rgba(2, 18, 36, 0.28);
+    }
+
+    .order-brand-row {
+      display: flex;
       align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .order-logo {
+      height: 52px;
+      width: auto;
+      object-fit: contain;
+      background: #06121d;
+      padding: 4px 8px;
+      border-radius: 12px;
+      border: 1px solid rgba(159, 235, 255, 0.35);
+    }
+
+    .order-box h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.3;
     }
 
     .price-tag {
-      font-size: 2.2rem;
-      font-weight: 700;
-      color: var(--primary-dark);
-      margin: 0.5rem 0;
+      font-size: 2.35rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0.25rem 0;
+      letter-spacing: -0.02em;
     }
 
     .price-tag span {
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 500;
-      color: var(--text-muted);
+      color: #bae6fd;
     }
 
     .info-list {
       list-style: none;
-      margin-top: 1rem;
     }
 
     .info-list li {
-      padding: 0.45rem 0;
-      border-bottom: 1px dashed var(--border);
-      font-size: 0.96rem;
+      padding: 0.55rem 0;
+      border-bottom: 1px dashed rgba(186, 230, 253, 0.24);
+      font-size: 0.93rem;
+      color: #e6f6ff;
     }
 
     .info-list li:last-child {
       border-bottom: none;
     }
 
+    .policy-note {
+      background: linear-gradient(135deg, rgba(16, 181, 232, 0.22), rgba(20, 184, 166, 0.18));
+      border: 1px solid rgba(159, 235, 255, 0.45);
+      border-radius: 14px;
+      padding: 1rem 1.15rem;
+      font-size: 0.88rem;
+      color: #f0fbff;
+    }
+
     .order-actions {
       display: flex;
       flex-direction: column;
-      gap: 0.85rem;
+      gap: 0.75rem;
     }
 
     .order-actions .btn {
-      text-align: center;
       width: 100%;
     }
 
-    .btn-primary {
-      background: var(--primary);
-      color: var(--white);
+    /* Order Form Card */
+    .order-card {
+      background: var(--white);
+      color: var(--text-main);
+      border-radius: 20px;
+      padding: 2.15rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      position: relative;
+      overflow: hidden;
     }
 
-    .btn-primary:hover {
-      background: var(--primary-dark);
+    .order-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--primary-dark), var(--aqua), var(--mint));
     }
 
-    .btn-soft {
-      background: #e0f2fe;
+    .form-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .form-heading h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .form-pill {
+      font-size: 0.75rem;
+      font-weight: 700;
       color: var(--primary-dark);
+      background: var(--ice);
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.95rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .form-group label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--sapphire);
+    }
+
+    .form-group label span {
+      color: #dc2626;
+    }
+
+    .link-action {
+      border: none;
+      background: var(--ice);
+      padding: 0.24rem 0.68rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      cursor: pointer;
+      transition: background-color 0.15s;
+    }
+
+    .link-action:hover {
+      background: #d5eaff;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.76rem 0.9rem;
+      border: 1.5px solid #cfe0f2;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      background: var(--ice-soft);
+      transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      background: var(--white);
+      border-color: var(--aqua);
+      box-shadow: 0 0 0 4px rgba(16, 181, 232, 0.16);
+    }
+
+    .qty-control {
+      display: flex;
+      align-items: stretch;
+      border: 1.5px solid #cfe0f2;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--ice-soft);
+    }
+
+    .qty-control input {
+      border: none;
+      border-radius: 0;
+      text-align: center;
+      background: transparent;
+      font-weight: 800;
+      -moz-appearance: textfield;
+    }
+
+    .qty-control input::-webkit-outer-spin-button,
+    .qty-control input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    .qty-btn {
+      width: 44px;
+      border: none;
+      background: linear-gradient(180deg, #e7f3ff 0%, #d4eaff 100%);
+      color: var(--sapphire);
+      font-size: 1.2rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .qty-btn:hover {
+      background: #c1e0ff;
+    }
+
+    .slot-note {
+      margin: 0;
+      padding: 0.78rem 0.95rem;
+      border-radius: 12px;
+      background: linear-gradient(90deg, #edf7ff 0%, #e9fbf7 100%);
+      border: 1px solid #b8e4f5;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--sapphire);
+    }
+
+    .estimate-box {
+      background: linear-gradient(135deg, #f0f9ff 0%, #ecfdf5 100%);
+      border: 1.5px solid #bae6fd;
+      border-radius: 14px;
+      padding: 1rem 1.15rem;
+      margin: 0.45rem 0 1.15rem;
+      display: grid;
+      gap: 0.38rem;
+    }
+
+    .estimate-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .estimate-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-top: 0.55rem;
+      margin-top: 0.2rem;
+      border-top: 1px dashed #7dd3fc;
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    .estimate-total strong {
+      font-size: 1.55rem;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--aqua) 60%, var(--mint) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .button-submit {
+      width: 100%;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--primary) 0%, var(--aqua) 100%);
+      box-shadow: 0 12px 26px rgba(0, 86, 179, 0.28);
+    }
+
+    .whatsapp-link {
+      display: none;
+      margin-top: 0.75rem;
+      width: 100%;
+      color: var(--white);
+      background: linear-gradient(135deg, var(--whatsapp) 0%, var(--whatsapp-dark) 100%);
+    }
+
+    .form-status {
+      margin-top: 0.75rem;
+      font-size: 0.86rem;
+      text-align: center;
+      min-height: 1.2rem;
+      color: var(--text-muted);
+    }
+
+    .form-status.is-error {
+      color: #b91c1c;
+      font-weight: 700;
+    }
+
+    .form-status.is-success {
+      color: #15803d;
+      font-weight: 700;
     }
 
     /* Updates Timeline */
     .updates-list {
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -315,26 +744,28 @@
 
     .update-item {
       background: var(--white);
-      border-left: 4px solid var(--accent);
-      padding: 1rem 1.25rem;
-      border-radius: 0 8px 8px 0;
+      border-left: 4px solid var(--aqua);
+      padding: 1.15rem 1.4rem;
+      border-radius: 0 14px 14px 0;
       border-top: 1px solid var(--border);
       border-right: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
     }
 
     .update-date {
-      font-size: 0.82rem;
-      font-weight: 700;
+      font-size: 0.8rem;
+      font-weight: 800;
       text-transform: uppercase;
       color: var(--primary);
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.2rem;
     }
 
     /* Contact Grid */
     .contact-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 1.5rem;
       text-align: center;
     }
@@ -342,7 +773,7 @@
     .contact-grid a {
       color: var(--primary);
       text-decoration: none;
-      font-weight: 500;
+      font-weight: 600;
     }
 
     .contact-grid a:hover {
@@ -351,21 +782,51 @@
 
     /* Footer */
     footer {
-      background: #0f172a;
+      background: linear-gradient(180deg, #07192b 0%, #030e1a 100%);
       color: #cbd5e1;
       text-align: center;
-      padding: 2rem 1.25rem;
-      font-size: 0.9rem;
+      padding: 2.6rem 1.25rem;
+      font-size: 0.92rem;
+    }
+
+    .footer-logo {
+      height: 58px;
+      width: auto;
+      object-fit: contain;
+      background: #06121d;
+      padding: 6px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(159, 235, 255, 0.24);
+      margin: 0 auto 0.95rem;
+      display: block;
     }
 
     footer a {
       color: #38bdf8;
       text-decoration: none;
+      font-weight: 600;
     }
 
     footer p + p {
       margin-top: 0.35rem;
-      opacity: 0.8;
+      opacity: 0.82;
+    }
+
+    @media (max-width: 880px) {
+      .order-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .order-card {
+        padding: 1.45rem;
+      }
     }
   </style>
 </head>
@@ -375,7 +836,7 @@
   <header>
     <div class="nav-container">
       <a href="#home" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <img src="o2life-logo.jpg" alt="O2life logo" class="brand-logo" />
         <span>O<sub>2</sub> Life</span>
       </a>
       <nav aria-label="Main navigation">
@@ -394,6 +855,7 @@
   <!-- Hero Section -->
   <section id="home" class="hero">
     <div class="hero-inner">
+      <img src="o2life-logo.jpg" alt="O2life packaged drinking water logo" class="hero-logo" />
       <div class="hero-badge">Trusted by 400+ Homes &amp; Offices in Hyderabad</div>
       <h1>Pure, Safe 20-Litre Drinking Water — Delivered Daily</h1>
       <p>
@@ -409,23 +871,37 @@
     </div>
   </section>
 
+  <!-- Trust Strip -->
+  <div class="trust-strip">
+    <div class="trust-inner">
+      <div>RO + UV Multi-Stage Purity</div>
+      <div>9:00 AM – 9:00 PM IST Delivery</div>
+      <div>Empty-Can Deposit Deduction</div>
+      <div>Gachibowli · Kokapet · Madhapur</div>
+    </div>
+  </div>
+
   <!-- About Section -->
   <section id="about" class="bg-light">
     <div class="container">
+      <div class="section-eyebrow">Quality You Can Trust</div>
       <h2 class="section-title">Why Choose O<sub>2</sub> Life?</h2>
       <p class="section-subtitle">
         Clean and safe drinking water is essential for good health. Every 20-litre jar undergoes strict quality checks so you receive pure water with care, trust, and consistency.
       </p>
       <div class="grid-3">
         <div class="card">
+          <div class="card-num">01</div>
           <h3>Multi-Stage RO + UV Purification</h3>
           <p>Purified through advanced Reverse Osmosis (RO) micro-filtration and UV sterilisation for fresh, clean drinking water without added minerals.</p>
         </div>
         <div class="card">
+          <div class="card-num">02</div>
           <h3>400+ Regular Customers</h3>
           <p>Proudly supplying homes, apartments, and corporate offices across Gachibowli with punctual and dependable daily service.</p>
         </div>
         <div class="card">
+          <div class="card-num">03</div>
           <h3>Corporate &amp; Bulk Supply</h3>
           <p>Reliable 20-litre jar supply for offices, events, and institutional orders with just 1–2 days prior notice.</p>
         </div>
@@ -434,28 +910,135 @@
   </section>
 
   <!-- Order Section -->
-  <section id="order">
+  <section id="order" class="order-band">
     <div class="container">
+      <div class="section-eyebrow">Instant Booking</div>
       <h2 class="section-title">Order Now</h2>
       <p class="section-subtitle">
-        Fast, hassle-free delivery between <strong>9 AM – 9 PM</strong>.
+        Fast, hassle-free delivery between <strong>9 AM – 9 PM IST</strong> (minimum 2 cans, earliest delivery +48 hours).
       </p>
-      <div class="order-box">
-        <div>
-          <h3>O<sub>2</sub> Life 20-Litre Packaged Drinking Water</h3>
-          <div class="price-tag">₹60 <span>/ 20-litre jar (M.R.P.)</span></div>
-          <ul class="info-list">
-            <li><strong>Timings:</strong> 9:00 AM – 9:00 PM (Daily)</li>
-            <li><strong>Delivery Areas:</strong> Gachibowli, Indira Nagar, Nanakramguda, Telecom Nagar, Kokapet, Khajaguda, Madhapur &amp; surrounding areas</li>
-            <li><strong>Bulk Orders:</strong> Supplied with 1–2 days prior request</li>
-          </ul>
+
+      <div class="order-grid">
+        <div class="order-box">
+          <div>
+            <div class="order-brand-row">
+              <img src="o2life-logo.jpg" alt="O2life logo" class="order-logo" />
+              <h3>O<sub>2</sub> Life 20-Litre Packaged Drinking Water</h3>
+            </div>
+            <div class="price-tag">₹60 <span>/ 20-litre jar (M.R.P.)</span></div>
+            <ul class="info-list">
+              <li><strong>Timings:</strong> 9:00 AM – 9:00 PM (Daily, IST)</li>
+              <li><strong>Minimum Order:</strong> 2 cans</li>
+              <li><strong>Refundable Jar Deposit:</strong> ₹200 per net unreturned/new can</li>
+              <li><strong>Delivery Areas:</strong> Gachibowli, Indira Nagar, Nanakramguda, Telecom Nagar, Kokapet, Khajaguda, Madhapur &amp; surrounding areas</li>
+              <li><strong>Bulk Orders:</strong> Supplied with 1–2 days prior request</li>
+            </ul>
+          </div>
+
+          <div class="policy-note">
+            Example: Ordering <strong>2 full cans</strong> with <strong>1 empty can</strong> returning charges deposit for only <strong>1 can</strong> (₹120 water + ₹200 deposit = ₹320).
+          </div>
+
+          <div class="order-actions">
+            <a href="https://wa.me/919848687481?text=Hi%20O2%20Life,%20I%20would%20like%20to%20place%20a%20refill%20order." target="_blank" rel="noopener" class="btn btn-whatsapp">
+              Order via WhatsApp
+            </a>
+            <a href="refill.html" class="btn btn-primary">Refill Order</a>
+            <a href="bulk.html" class="btn btn-soft">Bulk / Corporate Orders</a>
+          </div>
         </div>
-        <div class="order-actions">
-          <a href="https://wa.me/919848687481?text=Hi%20O2%20Life,%20I%20would%20like%20to%20place%20a%20refill%20order." target="_blank" rel="noopener" class="btn btn-whatsapp">
-            Order via WhatsApp
-          </a>
-          <a href="refill.html" class="btn btn-primary">Refill Order</a>
-          <a href="bulk.html" class="btn btn-soft">Bulk / Corporate Orders</a>
+
+        <div class="order-card">
+          <div class="form-heading">
+            <h3>Quick Refill &amp; Order Form</h3>
+            <span class="form-pill">Min 2 Cans</span>
+          </div>
+
+          <form id="o2OrderForm" novalidate>
+            <div class="form-group">
+              <label for="customerName">Customer Name / Company <span>*</span></label>
+              <input type="text" id="customerName" name="name" placeholder="e.g., Flat 405 / Rajesh Kumar" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactNo">Contact / WhatsApp No. <span>*</span></label>
+                <input type="tel" id="contactNo" name="contact" placeholder="10-digit mobile number" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required />
+              </div>
+
+              <div class="form-group">
+                <label for="deliveryDate">Delivery Date (Min +48h IST) <span>*</span></label>
+                <input type="date" id="deliveryDate" name="deliveryDate" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="address">Delivery Address &amp; Landmark <span>*</span></label>
+                <button type="button" class="link-action" id="useLocationBtn">Attach GPS pin</button>
+              </div>
+              <textarea id="address" name="address" rows="2" placeholder="Flat/Plot no., Apartment, Street, Area (e.g., Indiranagar, Gachibowli)" required></textarea>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bottles">No. of 20-Litre Cans (Min 2) <span>*</span></label>
+                <div class="qty-control">
+                  <button type="button" class="qty-btn" id="qtyMinus" aria-label="Decrease cans">−</button>
+                  <input type="number" id="bottles" name="bottles" min="2" max="200" value="2" required />
+                  <button type="button" class="qty-btn" id="qtyPlus" aria-label="Increase cans">+</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="emptyCans">Empty Cans Returning</label>
+                <div class="qty-control">
+                  <button type="button" class="qty-btn" id="emptyMinus" aria-label="Decrease empty cans">−</button>
+                  <input type="number" id="emptyCans" name="emptyCans" min="0" max="200" value="0" />
+                  <button type="button" class="qty-btn" id="emptyPlus" aria-label="Increase empty cans">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <p class="slot-note">
+                <strong>Delivery Window:</strong> Deliveries are made between 9 AM and 9 PM IST.
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label for="paymentMode">Payment Mode <span>*</span></label>
+              <select id="paymentMode" name="paymentMode" required>
+                <option value="G Pay">GPay / PhonePe / UPI</option>
+                <option value="Cash">Cash on Delivery</option>
+                <option value="Credit">Monthly Credit (Regular Accounts)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="remarks">Remarks (Optional)</label>
+              <input type="text" id="remarks" name="remarks" placeholder="e.g., Floor no., security gate pass, GSTIN" />
+            </div>
+
+            <div class="estimate-box" aria-live="polite">
+              <div class="estimate-line">
+                <span id="waterLine">Water (2 cans × ₹60)</span>
+                <span id="waterAmount">₹120</span>
+              </div>
+              <div class="estimate-line">
+                <span id="depositLine">Deposit (2 net cans × ₹200)</span>
+                <span id="depositAmount">₹400</span>
+              </div>
+              <div class="estimate-total">
+                <span>Estimated Total</span>
+                <strong id="estimateTotal">₹520</strong>
+              </div>
+            </div>
+
+            <button type="submit" class="btn button-submit" id="submitBtn">Place Water Order</button>
+            <a id="whatsappBtn" class="btn whatsapp-link" target="_blank" rel="noopener">Confirm / Send Order on WhatsApp</a>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </div>
@@ -464,6 +1047,7 @@
   <!-- Latest Updates Section -->
   <section id="updates" class="bg-light">
     <div class="container">
+      <div class="section-eyebrow">Milestones</div>
       <h2 class="section-title">Latest Updates</h2>
       <div class="updates-list">
         <div class="update-item">
@@ -489,20 +1073,24 @@
   <!-- Contact Section -->
   <section id="contact">
     <div class="container">
+      <div class="section-eyebrow">Get In Touch</div>
       <h2 class="section-title">Contact Us</h2>
       <p class="section-subtitle">Veerabhadra Agencies — Gachibowli, Hyderabad-32</p>
       <div class="contact-grid">
         <div class="card">
+          <div class="card-num">PH</div>
           <h3>Phone / WhatsApp</h3>
           <p><a href="tel:+919848687481">+91 98486 87481</a></p>
           <p><a href="tel:+919703259648">+91 97032 59648</a></p>
         </div>
         <div class="card">
+          <div class="card-num">@</div>
           <h3>Email</h3>
           <p><a href="mailto:badri@o2life.co.in">badri@o2life.co.in</a></p>
           <p><a href="mailto:o2lifehyd@gmail.com">o2lifehyd@gmail.com</a></p>
         </div>
         <div class="card">
+          <div class="card-num">HYD</div>
           <h3>Address</h3>
           <p>Veerabhadra Agencies</p>
           <p>Gachibowli, Hyderabad, Telangana</p>
@@ -513,9 +1101,245 @@
 
   <!-- Footer -->
   <footer>
+    <img src="o2life-logo.jpg" alt="O2life logo" class="footer-logo" />
     <p>&copy; 2026 O<sub>2</sub> Life — Veerabhadra Agencies. All Rights Reserved.</p>
     <p>Powered by <a href="https://o2life.co.in">O2 Life</a></p>
   </footer>
 
+  <script>
+    (function () {
+      const APPS_SCRIPT_URL = 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL';
+      const WHATSAPP_NUMBER = '919848687481';
+      const MIN_CANS = 2;
+      const PRICE_PER_CAN = 60;
+      const DEPOSIT_PER_CAN = 200;
+      const HOURS_48_MS = 48 * 60 * 60 * 1000;
+      const DELIVERY_WINDOW_NOTE = 'Delivery Window: 9 AM - 9 PM IST';
+
+      const form = document.getElementById('o2OrderForm');
+      const nameInput = document.getElementById('customerName');
+      const contactInput = document.getElementById('contactNo');
+      const dateInput = document.getElementById('deliveryDate');
+      const addressInput = document.getElementById('address');
+      const cansInput = document.getElementById('bottles');
+      const emptyInput = document.getElementById('emptyCans');
+      const paymentSelect = document.getElementById('paymentMode');
+      const remarksInput = document.getElementById('remarks');
+      const useLocationBtn = document.getElementById('useLocationBtn');
+
+      const waterLineEl = document.getElementById('waterLine');
+      const waterAmountEl = document.getElementById('waterAmount');
+      const depositLineEl = document.getElementById('depositLine');
+      const depositAmountEl = document.getElementById('depositAmount');
+      const totalEl = document.getElementById('estimateTotal');
+
+      const submitBtn = document.getElementById('submitBtn');
+      const whatsappBtn = document.getElementById('whatsappBtn');
+      const statusEl = document.getElementById('formStatus');
+
+      let gpsCoords = '';
+
+      function getMinDeliveryDateIST() {
+        const target = new Date(Date.now() + HOURS_48_MS);
+        return new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Asia/Kolkata',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit'
+        }).format(target);
+      }
+
+      function syncMinDate() {
+        const minDate = getMinDeliveryDateIST();
+        dateInput.min = minDate;
+        if (!dateInput.value || dateInput.value < minDate) {
+          dateInput.value = minDate;
+        }
+      }
+
+      function formatINR(value) {
+        return `₹${value.toLocaleString('en-IN')}`;
+      }
+
+      function formatDDMMYYYY(isoDate) {
+        const [y, m, d] = isoDate.split('-');
+        return `${d}/${m}/${y}`;
+      }
+
+      function calculateOrder() {
+        const cans = Math.max(MIN_CANS, Math.min(200, parseInt(cansInput.value, 10) || MIN_CANS));
+        const emptyCans = Math.max(0, Math.min(cans, parseInt(emptyInput.value, 10) || 0));
+
+        cansInput.value = cans;
+        emptyInput.value = emptyCans;
+        emptyInput.max = cans;
+
+        const depositCans = Math.max(0, cans - emptyCans);
+        const waterCost = cans * PRICE_PER_CAN;
+        const depositCost = depositCans * DEPOSIT_PER_CAN;
+        const total = waterCost + depositCost;
+
+        waterLineEl.textContent = `Water (${cans} cans × ₹${PRICE_PER_CAN})`;
+        waterAmountEl.textContent = formatINR(waterCost);
+
+        depositLineEl.textContent = emptyCans > 0
+          ? `Deposit (${depositCans} net cans × ₹${DEPOSIT_PER_CAN}; ${emptyCans} empty deducted)`
+          : `Deposit (${depositCans} cans × ₹${DEPOSIT_PER_CAN})`;
+        depositAmountEl.textContent = formatINR(depositCost);
+        totalEl.textContent = formatINR(total);
+
+        return { cans, emptyCans, depositCans, waterCost, depositCost, total };
+      }
+
+      document.getElementById('qtyMinus').addEventListener('click', () => {
+        cansInput.value = Math.max(MIN_CANS, (parseInt(cansInput.value, 10) || MIN_CANS) - 1);
+        calculateOrder();
+      });
+
+      document.getElementById('qtyPlus').addEventListener('click', () => {
+        cansInput.value = Math.min(200, (parseInt(cansInput.value, 10) || MIN_CANS) + 1);
+        calculateOrder();
+      });
+
+      document.getElementById('emptyMinus').addEventListener('click', () => {
+        emptyInput.value = Math.max(0, (parseInt(emptyInput.value, 10) || 0) - 1);
+        calculateOrder();
+      });
+
+      document.getElementById('emptyPlus').addEventListener('click', () => {
+        const maxEmpty = parseInt(cansInput.value, 10) || MIN_CANS;
+        emptyInput.value = Math.min(maxEmpty, (parseInt(emptyInput.value, 10) || 0) + 1);
+        calculateOrder();
+      });
+
+      cansInput.addEventListener('input', calculateOrder);
+      emptyInput.addEventListener('input', calculateOrder);
+
+      useLocationBtn.addEventListener('click', () => {
+        if (!navigator.geolocation) {
+          statusEl.className = 'form-status is-error';
+          statusEl.textContent = 'GPS is not supported on this browser.';
+          return;
+        }
+        useLocationBtn.textContent = 'Locating...';
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            const lat = pos.coords.latitude.toFixed(6);
+            const lng = pos.coords.longitude.toFixed(6);
+            gpsCoords = `https://maps.google.com/?q=${lat},${lng}`;
+            useLocationBtn.textContent = 'GPS attached ✓';
+            statusEl.className = 'form-status is-success';
+            statusEl.textContent = 'Location pin attached for delivery riders.';
+          },
+          () => {
+            useLocationBtn.textContent = 'Attach GPS pin';
+            statusEl.className = 'form-status is-error';
+            statusEl.textContent = 'Could not read GPS pin. Please include a landmark in address.';
+          }
+        );
+      });
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        syncMinDate();
+
+        const name = nameInput.value.trim();
+        const contact = contactInput.value.replace(/\D/g, '');
+        const address = addressInput.value.trim();
+        const deliveryDate = dateInput.value;
+        const paymentMode = paymentSelect.value;
+        const { cans, emptyCans, depositCans, waterCost, depositCost, total } = calculateOrder();
+
+        if (!name || contact.length !== 10 || !address || cans < MIN_CANS || deliveryDate < dateInput.min) {
+          statusEl.className = 'form-status is-error';
+          statusEl.textContent = `Check name, 10-digit phone, address, minimum ${MIN_CANS} cans, and delivery date (${dateInput.min} IST).`;
+          return;
+        }
+
+        const remarksParts = [
+          DELIVERY_WINDOW_NOTE,
+          `Empty returning: ${emptyCans}`,
+          `Deposit cans: ${depositCans}`,
+          `Est: ₹${total}`,
+          remarksInput.value.trim(),
+          gpsCoords ? `Map: ${gpsCoords}` : ''
+        ].filter(Boolean);
+
+        const remarks = remarksParts.join(' | ');
+        const formattedDate = formatDDMMYYYY(deliveryDate);
+
+        const payload = {
+          timestamp: new Date().toISOString(),
+          name,
+          contact,
+          address,
+          bottles: cans,
+          emptyCans,
+          depositCans,
+          deliveryDate: formattedDate,
+          deliveryWindow: DELIVERY_WINDOW_NOTE,
+          paymentMode,
+          waterCost,
+          depositCost,
+          estimatedTotal: total,
+          remarks
+        };
+
+        const waMessage = [
+          'New O2Life 20L Order:',
+          `Name: ${name}`,
+          `Phone: ${contact}`,
+          `Address: ${address}`,
+          `Full Cans: ${cans} (Empty returning: ${emptyCans})`,
+          `Deposit Cans: ${depositCans} (₹${depositCost})`,
+          `Water: ₹${waterCost} | Total Est: ₹${total}`,
+          `Date: ${formattedDate} (9 AM - 9 PM IST)`,
+          `Payment: ${paymentMode}`,
+          gpsCoords ? `Location: ${gpsCoords}` : '',
+          remarksInput.value.trim() ? `Remarks: ${remarksInput.value.trim()}` : ''
+        ].filter(Boolean).join('\n');
+
+        whatsappBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+        whatsappBtn.style.display = 'inline-flex';
+
+        if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.startsWith('YOUR_')) {
+          statusEl.className = 'form-status is-success';
+          statusEl.textContent = 'Ready to send on WhatsApp below (add Apps Script URL to log to Google Sheets).';
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting...';
+        statusEl.className = 'form-status';
+        statusEl.textContent = 'Saving your order...';
+
+        try {
+          await fetch(APPS_SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          });
+
+          statusEl.className = 'form-status is-success';
+          statusEl.textContent = `Order saved for ${formattedDate}. Tap below to confirm on WhatsApp.`;
+          form.reset();
+          gpsCoords = '';
+          useLocationBtn.textContent = 'Attach GPS pin';
+          syncMinDate();
+          calculateOrder();
+        } catch (err) {
+          statusEl.className = 'form-status is-error';
+          statusEl.textContent = 'Auto-save failed. Please tap WhatsApp below to place the order.';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Place Water Order';
+        }
+      });
+
+      syncMinDate();
+      calculateOrder();
+    })();
+  </script>
 </body>
 </html>
